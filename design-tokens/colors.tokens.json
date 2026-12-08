@@ -218,6 +218,12 @@
     "black": {
       "$type": "color",
       "$value": "#000000"
+    },
+    "alpha": {
+      "black40": {
+        "$type": "color",
+        "$value": "#00000066"
+      }
     }
   },
   "color": {
@@ -285,6 +291,19 @@
           },
           "figma": "Cores/Brand/Secondary",
           "swift": "PXColor.brandSecondary"
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{palette.pink.200}",
+        "$description": "Destaques suaves na cor principal (selos, seleção)",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.pink.200}",
+            "dark": "{palette.pink.800}"
+          },
+          "figma": "Cores/Brand/Accent",
+          "swift": "PXColor.brandAccent"
         }
       }
     },
@@ -393,6 +412,19 @@
           },
           "figma": "Cores/Background/Elevated",
           "swift": "PXColor.backgroundElevated"
+        }
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "{palette.alpha.black40}",
+        "$description": "Escurecimento atrás de sheets e modais",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.alpha.black40}",
+            "dark": "{palette.alpha.black40}"
+          },
+          "figma": "Cores/Background/Overlay",
+          "swift": "PXColor.backgroundOverlay"
         }
       }
     },

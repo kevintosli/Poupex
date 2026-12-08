@@ -68,6 +68,8 @@ public enum PXPalette {
     // Neutros
     public static let white = Color(pxHex: 0xFFFFFF)
     public static let black = Color(pxHex: 0x000000)
+    // Transparências
+    public static let black40 = Color(pxHex: 0x000000).opacity(0.4)
 }
 
 /// Cores semânticas. Cada uma troca sozinha entre claro e escuro.
@@ -83,6 +85,8 @@ public enum PXColor {
     public static let brandOnPrimary = Color(light: PXPalette.white, dark: PXPalette.black)
     /// Cor de apoio / destaques secundários (claro: purple/500, escuro: purple/400)
     public static let brandSecondary = Color(light: PXPalette.purple500, dark: PXPalette.purple400)
+    /// Destaques suaves na cor principal (selos, seleção) (claro: pink/200, escuro: pink/800)
+    public static let brandAccent = Color(light: PXPalette.pink200, dark: PXPalette.pink800)
     // Content
     /// Texto principal (claro: gray/900, escuro: gray/50)
     public static let contentPrimary = Color(light: PXPalette.gray900, dark: PXPalette.gray50)
@@ -101,6 +105,8 @@ public enum PXColor {
     public static let backgroundCard = Color(light: PXPalette.white, dark: PXPalette.gray900)
     /// Sheets, menus e popovers (claro: white, escuro: gray/800)
     public static let backgroundElevated = Color(light: PXPalette.white, dark: PXPalette.gray800)
+    /// Escurecimento atrás de sheets e modais (claro e escuro: black 40%)
+    public static let backgroundOverlay = PXPalette.black40
     // Border
     /// Bordas de campos e cards (claro: gray/200, escuro: gray/700)
     public static let borderDefault = Color(light: PXPalette.gray200, dark: PXPalette.gray700)

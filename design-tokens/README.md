@@ -3,6 +3,7 @@
 A fonte da verdade é o Figma (arquivo Poupex), em duas coleções de variáveis:
 
 - **Paleta**: 5 tons (Green, Blue, Purple, Pink, Gray) de 50 a 900, mais White e Black. Valores fixos, escondidos dos seletores do Figma.
+- **Medidas**: espaçamentos, raios e espessuras (migrados da antiga coleção Theme).
 - **Cores**: tokens semânticos com modos **Light** e **Dark**, todos apontando para a Paleta. A cor primária é o **pink**.
 
 `colors.tokens.json` espelha essas coleções no formato W3C Design Tokens (útil para o webapp). `Poupex/DesignSystem/PXColor.swift` é a versão em SwiftUI.
@@ -31,6 +32,7 @@ Use `PXColor` nas telas. `PXPalette` existe só para casos especiais (ilustraç�
 | brandPrimaryPressed | pink/600 | pink/300 | Estado pressionado |
 | brandPrimarySubtle | pink/50 | pink/900 | Fundos suaves com a cor principal |
 | brandOnPrimary | white | black | Texto e ícones sobre brandPrimary |
+| brandAccent | pink/200 | pink/800 | Selos e seleção suaves |
 | brandSecondary | purple/500 | purple/400 | Cor de apoio |
 | contentPrimary | gray/900 | gray/50 | Texto principal |
 | contentSecondary | gray/600 | gray/300 | Texto de apoio |
@@ -40,6 +42,7 @@ Use `PXColor` nas telas. `PXPalette` existe só para casos especiais (ilustraç�
 | backgroundPrimary | gray/50 | black | Fundo das telas |
 | backgroundCard | white | gray/900 | Cards e listas |
 | backgroundElevated | white | gray/800 | Sheets e menus |
+| backgroundOverlay | black 40% | black 40% | Escurecer atrás de modais |
 | borderDefault | gray/200 | gray/700 | Bordas |
 | borderSubtle | gray/100 | gray/800 | Separadores |
 | moneyExpense / Subtle | pink/600 · pink/100 | pink/300 · pink/900 | Gastei |
