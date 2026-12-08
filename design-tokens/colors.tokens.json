@@ -1,0 +1,581 @@
+{
+  "$description": "Tokens de cor do Poupex. Fonte: Figma, coleções 'Paleta' e 'Cores'. Primária = pink.",
+  "palette": {
+    "green": {
+      "50": {
+        "$type": "color",
+        "$value": "#F3FCF8"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#D5F5E8"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#94E5C6"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#40D4A6"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#25B289"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#258F6F"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#247B5F"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#226B54"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#1F5543"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#1B3F32"
+      }
+    },
+    "blue": {
+      "50": {
+        "$type": "color",
+        "$value": "#FBF9FF"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#F0EBFF"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#D9CEFF"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#C1B3FE"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#9E8FFC"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#726CF9"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#4F57F8"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#1E47F6"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#253AC1"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#262B88"
+      }
+    },
+    "purple": {
+      "50": {
+        "$type": "color",
+        "$value": "#FCF9FE"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#F5EAFD"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#E6CAF9"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#D8ACF6"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#C482F2"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#AE52EC"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#9E30E9"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#8D0AE5"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#7102BD"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#56028E"
+      }
+    },
+    "pink": {
+      "50": {
+        "$type": "color",
+        "$value": "#FFF8FA"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#FFE8EF"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#FFC5D8"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#FFA1C2"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#FF69A3"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#EB2A83"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#C92970"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#AF2862"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#8A244E"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#631F3A"
+      }
+    },
+    "gray": {
+      "50": {
+        "$type": "color",
+        "$value": "#F8FAFB"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#E9EEF3"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#C9D7E2"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#AAC0D1"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#8DA0B1"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#71818E"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#616F7A"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#55616B"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#444D55"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#32393F"
+      }
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#FFFFFF"
+    },
+    "black": {
+      "$type": "color",
+      "$value": "#000000"
+    },
+    "alpha": {
+      "black40": {
+        "$type": "color",
+        "$value": "#00000066"
+      }
+    }
+  },
+  "color": {
+    "brand": {
+      "primary": {
+        "$type": "color",
+        "$value": "{palette.pink.500}",
+        "$description": "Cor principal: botões, toggles, tint do app",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.pink.500}",
+            "dark": "{palette.pink.400}"
+          },
+          "figma": "Cores/Brand/Primary",
+          "swift": "PXColor.brandPrimary"
+        }
+      },
+      "primaryPressed": {
+        "$type": "color",
+        "$value": "{palette.pink.600}",
+        "$description": "Estado pressionado da cor principal",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.pink.600}",
+            "dark": "{palette.pink.300}"
+          },
+          "figma": "Cores/Brand/Primary Pressed",
+          "swift": "PXColor.brandPrimaryPressed"
+        }
+      },
+      "primarySubtle": {
+        "$type": "color",
+        "$value": "{palette.pink.50}",
+        "$description": "Fundo suave com a cor principal (chips, notas)",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.pink.50}",
+            "dark": "{palette.pink.900}"
+          },
+          "figma": "Cores/Brand/Primary Subtle",
+          "swift": "PXColor.brandPrimarySubtle"
+        }
+      },
+      "onPrimary": {
+        "$type": "color",
+        "$value": "{palette.white}",
+        "$description": "Texto e ícones sobre Brand/Primary",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.white}",
+            "dark": "{palette.black}"
+          },
+          "figma": "Cores/Brand/On Primary",
+          "swift": "PXColor.brandOnPrimary"
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{palette.purple.500}",
+        "$description": "Cor de apoio / destaques secundários",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.purple.500}",
+            "dark": "{palette.purple.400}"
+          },
+          "figma": "Cores/Brand/Secondary",
+          "swift": "PXColor.brandSecondary"
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{palette.pink.200}",
+        "$description": "Destaques suaves na cor principal (selos, seleção)",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.pink.200}",
+            "dark": "{palette.pink.800}"
+          },
+          "figma": "Cores/Brand/Accent",
+          "swift": "PXColor.brandAccent"
+        }
+      }
+    },
+    "content": {
+      "primary": {
+        "$type": "color",
+        "$value": "{palette.gray.900}",
+        "$description": "Texto principal",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.gray.900}",
+            "dark": "{palette.gray.50}"
+          },
+          "figma": "Cores/Content/Primary",
+          "swift": "PXColor.contentPrimary"
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{palette.gray.600}",
+        "$description": "Texto de apoio, legendas",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.gray.600}",
+            "dark": "{palette.gray.300}"
+          },
+          "figma": "Cores/Content/Secondary",
+          "swift": "PXColor.contentSecondary"
+        }
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{palette.gray.300}",
+        "$description": "Texto e ícones desabilitados",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.gray.300}",
+            "dark": "{palette.gray.700}"
+          },
+          "figma": "Cores/Content/Disabled",
+          "swift": "PXColor.contentDisabled"
+        }
+      },
+      "inverted": {
+        "$type": "color",
+        "$value": "{palette.white}",
+        "$description": "Texto sobre fundos escuros/claros invertidos",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.white}",
+            "dark": "{palette.gray.900}"
+          },
+          "figma": "Cores/Content/Inverted",
+          "swift": "PXColor.contentInverted"
+        }
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{palette.pink.600}",
+        "$description": "Texto e links na cor principal (contraste AA)",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.pink.600}",
+            "dark": "{palette.pink.300}"
+          },
+          "figma": "Cores/Content/Brand",
+          "swift": "PXColor.contentBrand"
+        }
+      }
+    },
+    "background": {
+      "primary": {
+        "$type": "color",
+        "$value": "{palette.gray.50}",
+        "$description": "Fundo das telas",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.gray.50}",
+            "dark": "{palette.black}"
+          },
+          "figma": "Cores/Background/Primary",
+          "swift": "PXColor.backgroundPrimary"
+        }
+      },
+      "card": {
+        "$type": "color",
+        "$value": "{palette.white}",
+        "$description": "Cards e listas agrupadas",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.white}",
+            "dark": "{palette.gray.900}"
+          },
+          "figma": "Cores/Background/Card",
+          "swift": "PXColor.backgroundCard"
+        }
+      },
+      "elevated": {
+        "$type": "color",
+        "$value": "{palette.white}",
+        "$description": "Sheets, menus e popovers",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.white}",
+            "dark": "{palette.gray.800}"
+          },
+          "figma": "Cores/Background/Elevated",
+          "swift": "PXColor.backgroundElevated"
+        }
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "{palette.alpha.black40}",
+        "$description": "Escurecimento atrás de sheets e modais",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.alpha.black40}",
+            "dark": "{palette.alpha.black40}"
+          },
+          "figma": "Cores/Background/Overlay",
+          "swift": "PXColor.backgroundOverlay"
+        }
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{palette.gray.200}",
+        "$description": "Bordas de campos e cards",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.gray.200}",
+            "dark": "{palette.gray.700}"
+          },
+          "figma": "Cores/Border/Default",
+          "swift": "PXColor.borderDefault"
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{palette.gray.100}",
+        "$description": "Separadores e divisórias",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.gray.100}",
+            "dark": "{palette.gray.800}"
+          },
+          "figma": "Cores/Border/Subtle",
+          "swift": "PXColor.borderSubtle"
+        }
+      }
+    },
+    "money": {
+      "expense": {
+        "$type": "color",
+        "$value": "{palette.pink.600}",
+        "$description": "Gastei: valores e ícones de saída",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.pink.600}",
+            "dark": "{palette.pink.300}"
+          },
+          "figma": "Cores/Money/Expense",
+          "swift": "PXColor.moneyExpense"
+        }
+      },
+      "expenseSubtle": {
+        "$type": "color",
+        "$value": "{palette.pink.100}",
+        "$description": "Gastei: fundo do ícone/chip",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.pink.100}",
+            "dark": "{palette.pink.900}"
+          },
+          "figma": "Cores/Money/Expense Subtle",
+          "swift": "PXColor.moneyExpenseSubtle"
+        }
+      },
+      "income": {
+        "$type": "color",
+        "$value": "{palette.green.600}",
+        "$description": "Recebi: valores e ícones de entrada",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.green.600}",
+            "dark": "{palette.green.300}"
+          },
+          "figma": "Cores/Money/Income",
+          "swift": "PXColor.moneyIncome"
+        }
+      },
+      "incomeSubtle": {
+        "$type": "color",
+        "$value": "{palette.green.100}",
+        "$description": "Recebi: fundo do ícone/chip",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.green.100}",
+            "dark": "{palette.green.900}"
+          },
+          "figma": "Cores/Money/Income Subtle",
+          "swift": "PXColor.moneyIncomeSubtle"
+        }
+      },
+      "savings": {
+        "$type": "color",
+        "$value": "{palette.blue.600}",
+        "$description": "Guardei: valores e ícones de economia",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.blue.600}",
+            "dark": "{palette.blue.300}"
+          },
+          "figma": "Cores/Money/Savings",
+          "swift": "PXColor.moneySavings"
+        }
+      },
+      "savingsSubtle": {
+        "$type": "color",
+        "$value": "{palette.blue.100}",
+        "$description": "Guardei: fundo do ícone/chip",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.blue.100}",
+            "dark": "{palette.blue.900}"
+          },
+          "figma": "Cores/Money/Savings Subtle",
+          "swift": "PXColor.moneySavingsSubtle"
+        }
+      }
+    },
+    "feedback": {
+      "success": {
+        "$type": "color",
+        "$value": "{palette.green.600}",
+        "$description": "Sucesso, confirmações",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.green.600}",
+            "dark": "{palette.green.300}"
+          },
+          "figma": "Cores/Feedback/Success",
+          "swift": "PXColor.feedbackSuccess"
+        }
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "{palette.pink.700}",
+        "$description": "Erros e ações destrutivas",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.pink.700}",
+            "dark": "{palette.pink.300}"
+          },
+          "figma": "Cores/Feedback/Danger",
+          "swift": "PXColor.feedbackDanger"
+        }
+      },
+      "info": {
+        "$type": "color",
+        "$value": "{palette.blue.600}",
+        "$description": "Informações e dicas",
+        "$extensions": {
+          "modes": {
+            "light": "{palette.blue.600}",
+            "dark": "{palette.blue.300}"
+          },
+          "figma": "Cores/Feedback/Info",
+          "swift": "PXColor.feedbackInfo"
+        }
+      }
+    }
+  }
+}
